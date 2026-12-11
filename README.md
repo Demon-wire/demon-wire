@@ -8,7 +8,7 @@
                                                                                                               
   <p align="center">
     14-year-old Hobby Developer & Streamer <br/>
-    Currently building <strong>Teenager OS</strong> – a Linux Distro especially for teenager<br/>                                                                  
+    Currently building <strong>Soße Clan Stats <strong> – a FaceIt Stats Analyzer<br/>                                                                  
   </p>                                                                                                        
                                                                                                               
   <br/>                                                                                                       
